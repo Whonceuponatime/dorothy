@@ -3,7 +3,7 @@
 Windows WPF network security testing application for authorized maritime and enterprise network resilience evaluation.
 
 Publisher: SeaNet Co., Ltd. — https://seacuredb.com
-Current version: 2.5.0
+Current version: 2.5.3
 
 ## Authorized Use Only
 
@@ -34,7 +34,7 @@ This software is intended strictly for legitimate network testing in controlled 
 
 ## Installation
 
-Run `installer/SEACURE(TOOL)_Setup_2.5.0.exe`. The installer:
+Run `installer/SEACURE(TOOL)_Setup_2.5.3.exe`. The installer:
 
 - Detects previous installations and performs an in-place upgrade
 - Registers uninstaller, desktop shortcut (optional), start menu group
